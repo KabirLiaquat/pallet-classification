@@ -1,0 +1,8 @@
+filename,prediction,damage_score
+broken_pallet_1.jpg,Good,0.2834767699241638
+broken_pallet_2.jpg,Damaged,0.9999842643737793
+broken_pallet_3.jpg,Good,0.44363391399383545
+broken_pallet_4.png,Good,0.018282035365700722
+broken_pallet_5.jpg,Good,0.13779425621032715
+broken_pallet_6.jpg,Damaged,0.8373023271560669
+images.jpg,Good,0.006703583057969809

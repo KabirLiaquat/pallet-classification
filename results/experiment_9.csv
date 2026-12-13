@@ -1,0 +1,2 @@
+experiment,model,image_size,dropout,learning_rate,accuracy,precision,recall,f1,false_positives,false_negatives,training_seconds,best_epoch
+E9,MobileNetV2,160,0.3,0.001,0.959731543624161,0.9714285714285714,0.9714285714285714,0.9714285714285714,3,3,321.2975971000269,7

@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+pillow
+scikit-learn
+jupyterlab
+ipykernel
+# Install tensorflow separately when ready for model training.

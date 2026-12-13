@@ -1,0 +1,2 @@
+experiment,architecture,image_size,dropout,learning_rate,accuracy,precision,recall,f1,false_positives,false_negatives,training_seconds,best_epoch
+E10,EfficientNetB0,128,0.3,0.001,0.8859060402684564,0.9150943396226415,0.9238095238095239,0.919431279620853,9,8,439.2764520002529,9
